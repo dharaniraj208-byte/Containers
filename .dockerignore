@@ -1,0 +1,16 @@
+node_modules
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+dist
+coverage
+lcov.info
+*.log
+*.md
+.DS_Store
+.vscode
+.idea
+.github
+public/assets/aistudio

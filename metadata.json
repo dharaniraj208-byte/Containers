@@ -1,0 +1,6 @@
+{
+  "name": "Canteen Queue · Docker Workbench",
+  "description": "Containerised Canteen Queue application with a multi-stage Dockerfile, Docker Compose PostgreSQL stack, live queue API, and verification workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
